@@ -1,0 +1,16 @@
+{
+    "java.project.referencedLibraries": [
+        "c:\\ExpenseManager\\libs\\javafx.base.jar",
+        "c:\\ExpenseManager\\libs\\javafx.fxml.jar",
+        "c:\\ExpenseManager\\libs\\javafx.controls.jar",
+        "c:\\ExpenseManager\\libs\\javafx.graphics.jar",
+        "c:\\ExpenseManager\\libs\\javafx.media.jar",
+        "c:\\ExpenseManager\\libs\\javafx-swt.jar",
+        "c:\\ExpenseManager\\libs\\ojdbc8.jar",
+        "c:\\ExpenseManager\\libs\\javafx.swing.jar",
+        "c:\\ExpenseManager\\libs\\javafx.web.jar"
+    ],
+    "java.project.sourcePaths": [
+        "src"
+    ]
+}

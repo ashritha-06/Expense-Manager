@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ExpenseManager",
+            "request": "launch",
+            "mainClass": "ExpenseManager",
+            "projectName": "ExpenseManager_a413f90d"
+        },
+        {
+            "type": "java",
+            "name": "Launch JavaFX",
+            "request": "launch",
+            "mainClass": "ExpenseManager",
+            "vmArgs": "--module-path \"C:/JavaFX/javafx-sdk-21.0.9/lib\" --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}
